@@ -1,38 +1,65 @@
+<div align="center">
+
+<a href="https://mayday-gaming.github.io/normal-game/"><img src="docs/cover.jpg" alt="The NORMAL GAME title over an open-space office, with the button Timbra il cartellino" width="860"></a>
+
 # NORMAL GAME
 
-*Una giornata assolutamente normale in ufficio.*
+**An absolutely normal day at the office.**
 
-Gioco 2D in prima persona: sei **Giammario**, stagista alla Big Company.
-Dalla tua postazione controlli tutto e tutti, sembri occupato quando Ubaldo ti guarda,
-arrivi in mensa prima di tutti… e poi ti alzi e vai via.
+[![Play in your browser](https://img.shields.io/badge/▶_play-in_your_browser-2e9a4a?style=for-the-badge)](https://mayday-gaming.github.io/normal-game/)
 
-## Come si gioca
+![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-3f8f88) ![platform: phone + desktop](https://img.shields.io/badge/platform-phone_+_desktop-555) ![language: Italian](https://img.shields.io/badge/language-Italian-555)
 
-Apri `index.html` in un browser (desktop o telefono). Nessuna dipendenza. Si gioca col touch, col mouse o **tutto da tastiera** (i tasti sono scritti sui pulsanti).
+</div>
 
-La giornata:
+A 2D first-person game: you are **Giammario**, an intern at the Big Company. From your desk you keep an eye on everything and everyone, look busy when Ubaldo is watching, get to the canteen before anyone else… and then get up and leave.
 
-1. **Mattina alla postazione**: trascina per guardarti intorno, digita le parole del report per sembrare occupato.
-   - 🛰 **Controllo**: mappa dell'ufficio, fame dei colleghi, cono visivo di Ubaldo.
-   - 🎮 **Ladder**: mini *BIG COMPANY — Ladder Climbing* (le monete diventano spiccioli per le macchinette).
-   - Eventi: mail, telefonate e call con Ubaldo (in call lui resta in ufficio e ti chiede di condividere le slide giuste), aggiornamenti di Windows, mosche, canestro col report, chat con i colleghi, caffè, pianta, palline di carta.
-   - Ubaldo gira, parla, ti fissa e a volte passa alla scrivania a farti domande.
-2. **☕ Macchinette**: caffè da erogare al punto giusto, snack incastrati da scuotere, chiacchiere con i colleghi (con soffiate utili)… e Ubaldo che può arrivare.
-3. **Corridoio**: alterna SX/DX, schiva Mauro, rallenta sul bagnato.
-4. **Mensa**: apre alle 12:30, porzioni limitate, a volte Ubaldo si siede al tuo tavolo.
-5. **Pomeriggio**: combatti l'abbiocco, completa gli obiettivi (riunione, caffè, report), sopravvivi alla **riunione-bingo delle 15** sulle buzzword.
-6. **Vai via**: muoviti solo quando Ubaldo è di spalle (o quando è dal Direttore…), poi passa il badge.
+## How to play
 
-### Tastiera
+1. **Morning at your desk**: drag to look around, type the words of the report to look busy. Check the office map, play a mini *Ladder Climbing* for vending-machine change, and handle mail, calls, Windows updates, flies and Ubaldo's questions.
+2. **Coffee machines**: pour the coffee at the right moment, shake the stuck snacks, chat with colleagues for useful tips… and watch out for Ubaldo.
+3. **Corridor**: alternate left and right, dodge Mauro, slow down on the wet floor.
+4. **Canteen**: opens at 12:30, portions are limited, and sometimes Ubaldo sits at your table.
+5. **Afternoon**: fight the drowsiness, finish your goals and survive the **3pm buzzword-bingo meeting**.
+6. **Leave**: move only when Ubaldo has his back to you, then swipe your badge.
 
-| Dove | Tasti |
-|---|---|
-| Ovunque | `Invio`/`Spazio` conferma · `1`-`9` scelte nei dialoghi |
-| Postazione | lettere = digita · `Tab` cambia schermo · `Esc` boss key · `Spazio` salta (Ladder) · `1` macchinette · `2` tempo veloce · `Invio` alzati · `←` `→` guarda · `R` `T` `U` `Y` `N` `C` `B` eventi |
-| Macchinette | `1` caffè · `2` snack · `3` chiacchiera · `Invio` torna · `Spazio` eroga/scuoti · `1`-`6` snack |
-| Corridoio | `←` `→` (o `A` `D`) passi e schivate |
-| Mensa | `1`-`3` scegli piatto · `1`-`4`/`Spazio` mangia · `Invio` torna |
-| Riunione | `1`-`9` segna la parola · `A`/`Spazio` annuisci |
-| Uscita | tieni `Spazio` per camminare · `Spazio` per il badge |
+## Controls
 
-Musica ed effetti sono sintetizzati con WebAudio.
+Touch, mouse or **all keyboard**: the keys are written on the buttons.
+
+| Where | Keys |
+| --- | --- |
+| Everywhere | `Enter` / `Space` confirm · `1`-`9` dialogue choices |
+| Desk | letters type · `Tab` switch screen · `Esc` boss key · `1` coffee machines · `2` fast time · `Enter` get up |
+| Coffee machines | `1` coffee · `2` snack · `3` chat · `Space` pour or shake |
+| Corridor | `←` `→` (or `A` `D`) steps and dodges |
+| Canteen | `1`-`3` pick a dish · `Space` eat |
+| Meeting | `1`-`9` mark a word · `A` / `Space` nod |
+| Exit | hold `Space` to walk · `Space` for the badge |
+
+## Run it locally
+
+The whole game is a single `index.html` with no dependencies and no build step: download it and open it
+in a browser, or serve the folder.
+
+```sh
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Built with
+
+- One `index.html`, no dependencies
+- Music and effects synthesised with Web Audio
+
+## Changelog and authors
+
+- What changed in each version: [CHANGELOG.md](CHANGELOG.md)
+- Who made what, and the work by others it uses: [AUTHORS.md](AUTHORS.md)
+
+---
+
+<div align="center">
+
+<sub>Part of <a href="https://mayday-gaming.github.io/"><b>Mayday Gaming</b></a>, hand-made games that run in the browser · made by <a href="https://github.com/its-me-mayday">Luca Maggio</a></sub>
+
+</div>
